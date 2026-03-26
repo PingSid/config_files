@@ -1,0 +1,44 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 28,
+
+  "modules-left": ["hyprland/workspaces"],
+  "modules-center": [],
+  "modules-right": ["clock", "battery"],
+
+  "hyprland/workspaces": {
+    "format": "{icon}",
+    "on-click": "activate",
+    "format-icons": {
+      "active": "●",
+      "default": "○"
+    },
+"hyprland/workspaces": {
+  "format": "{icon}",
+  "on-click": "activate",
+  "sort-by-number": true,
+  "format-icons": {
+    "active": "●",
+    "default": "○"
+  }
+}  },
+
+  "clock": {
+    "interval": 60,
+    "format": "{:%d-%m-%Y  %I:%M %p}",
+    "tooltip": false
+  },
+
+  "battery": {
+    "format": "{icon} {capacity}%",
+    "format-charging": " {capacity}%",
+    "format-plugged": " {capacity}%",
+    "format-icons": [" ", " ", " ", " ", " "],
+    "states": {
+      "warning": 30,
+      "critical": 15
+    },
+    "tooltip": false
+  }
+}
